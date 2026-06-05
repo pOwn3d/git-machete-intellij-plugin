@@ -27,6 +27,7 @@ public abstract class BaseGraphTable extends JBTable {
     // This causes the branch tooltips (sync to parent status descriptions)
     // to be displayed on the whole Git Machete panel width instead of just over the text.
     setAutoResizeMode(JBTable.AUTO_RESIZE_OFF);
+    setFillsViewportHeight(true);
   }
 
   public abstract @Nullable IGitMacheteRepositorySnapshot getGitMacheteRepositorySnapshot();
